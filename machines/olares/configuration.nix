@@ -55,6 +55,9 @@ in
       "/opt/homeassistant/config" = {
         d.mode = "0777";
       };
+      "/opt/zwave/store" = {
+        d.mode = "0777";
+      };
     };
   };
 
