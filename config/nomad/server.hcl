@@ -85,6 +85,11 @@ client {
     read_only = false
   }
 
+  host_volume "zwave_store" {
+    path = "/opt/zwave/store"
+    read_only = false
+  }
+
   host_network "eth" {
     interface = "enp129s0"
   }
